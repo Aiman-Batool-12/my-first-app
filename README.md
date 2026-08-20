@@ -1,7 +1,7 @@
 # MY First Docker App
 
 ## Description
-This is my first Docker application built using Flask and PostgresSQL. The applocation is containerized using Docker Compose.
+This is my first Docker application built using Flask and PostgreSQL. The application is containerized using Docker Compose.
 
 ## Technologies Used
 - Python
